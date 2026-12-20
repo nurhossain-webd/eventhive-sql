@@ -20,7 +20,7 @@ The project focuses on relational database design, entity relationships, databas
 
 The database consists of three entities: `users`, `events` and `bookings`.
 
-![EventHive ERD](./EventHive-ERD.png)
+![EventHive ERD](./EventHive-ERD.drawio.png)
 
 ## Database Design
 
@@ -75,7 +75,7 @@ All four SQL queries are available in the [queries.sql](./queries.sql) file.
 
 ## Viva Video
 
-**Video Link:** [Watch Viva Video](YOUR_VIDEO_LINK)
+**Video Link:** [Watch Viva Video]https://drive.google.com/drive/folders/1hV6sed_CGdwhaF7Cxq4Iu7RXoqMJSBVN?usp=sharing
 
 The viva covers the following PostgreSQL concepts:
 
@@ -83,4 +83,5 @@ The viva covers the following PostgreSQL concepts:
 2. Foreign keys and referential integrity.
 3. Differences between WHERE and HAVING.
 4. Differences between INNER JOIN and LEFT JOIN.
+
 # eventhive-sql
